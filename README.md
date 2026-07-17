@@ -1,6 +1,4 @@
-# Implied-Volatility-Surface
 
-downloads live SPY option quotes, solves for market implied volatility, and fits both a baseline SVI model and a single SSVI surface across strike and expiry.
 
 
 ### Overview:
@@ -148,7 +146,7 @@ At least five observations are required for an expiration because the raw SVI sl
  
 This produces useful individual volatility smiles, but every expiration is calibrated separately. There is no shared structure across maturity, so the slices can appear disconnected and the model does not directly control calendar consistency.
 
-![Baseline SVI surface](figures/svi_surface.png)
+<img width="1677" height="815" alt="Screenshot 2026-07-17 at 10 32 54 AM" src="https://github.com/user-attachments/assets/e1517757-3afa-45fe-bf5f-7a5d4ec8a93a" />
 
 ### SSVI model
  
@@ -247,7 +245,8 @@ implied_volatility(k, T) = sqrt(w(k, theta(T)) / T)
  
 The Plotly figure displays the fitted surface and overlays the market-derived implied volatility observations at their original log-moneyness and expiration.
 
-![SSVI surface](figures/ssvi_surface.png)
+<img width="1692" height="805" alt="Screenshot 2026-07-17 at 10 30 28 AM" src="https://github.com/user-attachments/assets/7ee81dc8-53ee-4598-b3c8-a35675e3960f" />
+
 
 ### Fit evaluation
  
